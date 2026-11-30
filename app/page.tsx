@@ -637,41 +637,22 @@ export default function Home() {
           </a>
 
           <a
-
             className="button-secondary"
-
             href="https\://github.com/wagnerRam"
-
             target="_blank"
-
             rel="noreferrer"
-
           >
-
             Acessar GitHub ↗
-
           </a>
-
         </div>
-
       </section>
-
       <footer className="site-footer">
-
         <a href="#inicio" className="brand">
-
-          WR<span>.</span>
-
+          WLRamos<span>.</span>
         </a>
-
         <p>Desenvolvido por Wagner Ramos.</p>
-
         <a href="#inicio">Voltar ao topo ↑</a>
-
       </footer>
-
     </main>
-
   );
-
 }
