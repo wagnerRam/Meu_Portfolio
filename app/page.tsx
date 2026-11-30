@@ -149,9 +149,7 @@ export default function Home() {
       <header className="navbar">
 
         <a href="#inicio" className="brand">
-
-          WR<span>.</span>
-
+          WLRamos<span>.</span>
         </a>
 
         <nav className="nav-links" aria-label="Navegação principal">
