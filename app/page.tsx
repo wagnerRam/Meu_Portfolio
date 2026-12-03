@@ -12,6 +12,7 @@ interface Project {
   technologies: string[];
   status: string;
   previewUrl?: string;
+  previewImage?: string;
 }
 
 const projects: Project[] = [
@@ -23,7 +24,9 @@ const projects: Project[] = [
     description:
       "Site de uma barbearia com apresentação dos serviços e fluxo de agendamento para os clientes.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
-    status: "Em desenvolvimento",
+    status: "Demonstração online",
+    previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/",
+    previewImage: "/images/landing-barbearia.png",
   },
 
   {
@@ -33,7 +36,9 @@ const projects: Project[] = [
     description:
       "Painel administrativo da barbearia, pensado para reunir a rotina de gestão em um só lugar, com acompanhamento de agendamentos, serviços, profissionais e informações financeiras.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    status: "Em desenvolvimento",
+    status: "Demonstração online",
+    previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/dashboard",
+    previewImage: "/images/dashboard.png",
   },
 
   {
@@ -43,7 +48,7 @@ const projects: Project[] = [
     description:
       "Site demonstrativo de uma clínica odontológica, com apresentação dos tratamentos, informações da clínica e canais de contato para novos pacientes.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    status: "Concluído",
+    status: "Demonstração online",
     previewUrl: "https\://odonto-prime.wagner19ramos.workers.dev",
   },
 
@@ -296,7 +301,7 @@ export default function Home() {
                   <ProjectPreview
                     name={project.name}
                     url={project.previewUrl}
-                    image="/images/odonto-prime-preview.png"
+                    image={project.previewImage ?? "/images/odonto-prime-preview.png"}
                   />
                 ) : (
                   <span className="project-arrow">↗</span>
