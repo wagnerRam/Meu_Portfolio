@@ -13,6 +13,7 @@ interface Project {
   status: string;
   previewUrl?: string;
   previewImage?: string;
+  repositoryUrl?: string;
 }
 
 const projects: Project[] = [
@@ -26,6 +27,7 @@ const projects: Project[] = [
     status: "Demonstração online",
     previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/",
     previewImage: "/images/landing-barbearia.png",
+    repositoryUrl: "https://github.com/wagnerRam/thawblack-portfolio",
   },
   {
     number: "02",
@@ -37,6 +39,7 @@ const projects: Project[] = [
     status: "Demonstração online",
     previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/dashboard",
     previewImage: "/images/dashboard.png",
+    repositoryUrl: "https://github.com/wagnerRam/thawblack-portfolio",
   },
   {
     number: "03",
@@ -47,15 +50,17 @@ const projects: Project[] = [
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     status: "Demonstração online",
     previewUrl: "https://odonto-prime.wagner19ramos.workers.dev/",
+    repositoryUrl: "https://github.com/wagnerRam/odonto-prime",
   },
   {
     number: "04",
     name: "Election Pipeline",
     category: "PYTHON · DADOS",
     description:
-      "Projeto em Python para organizar e processar dados eleitorais do TSE, com etapas automatizadas e testes para conferir o processamento.",
-    technologies: ["Python", "Pytest", "API de dados"],
-    status: "Projeto pessoal",
+      "Pipeline de engenharia de dados em desenvolvimento para coletar, processar e disponibilizar resultados eleitorais oficiais do TSE. A API, o armazenamento histórico e o dashboard ainda fazem parte das próximas etapas.",
+    technologies: ["Python", "Pandas", "FastAPI", "Pytest"],
+    status: "Em desenvolvimento",
+    repositoryUrl: "https://github.com/wagnerRam/election_pipeline",
   },
   {
     number: "05",
@@ -313,6 +318,16 @@ export default function Home() {
                   />
                 ) : (
                   <span className="project-arrow">↗</span>
+                )}
+                {project.repositoryUrl && (
+                  <a
+                    className="project-source-link"
+                    href={project.repositoryUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Ver código-fonte no GitHub ↗
+                  </a>
                 )}
               </div>
             </article>
