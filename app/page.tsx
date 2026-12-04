@@ -38,7 +38,7 @@ const projects: Project[] = [
     description:
       "Painel administrativo da barbearia, pensado para reunir a rotina de gestão em um só lugar, com acompanhamento de agendamentos, serviços, profissionais e informações financeiras.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    status: "Demonstração online",
+    status: "Freelancer · cliente real",
     previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/dashboard",
     previewImage: "/images/dashboard.png",
     repositoryUrl: "https://github.com/wagnerRam/thawblack-portfolio",
@@ -61,8 +61,10 @@ const projects: Project[] = [
     description:
       "Site institucional desenvolvido para uma empresa real de serralheria, com apresentação dos serviços, galeria de projetos e formulário de contato para solicitação de orçamentos integrado ao Supabase.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
-    status: "Projeto freelancer · site publicado",
+    status: "Freelancer · cliente real",
     liveUrl: "https://serralheria-atual.vercel.app",
+    previewUrl: "https://serralheria-atual.vercel.app",
+    previewImage: "/images/serralheria-atual-preview.webp",
     repositoryUrl: "https://github.com/wagnerRam/serralheriaAtual",
   },
   {
