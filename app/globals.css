@@ -2703,3 +2703,59 @@ button {
     pointer-events: none !important;
   }
 }
+
+
+/* APRESENTAÇÃO — IDENTIDADE PROFISSIONAL */
+.hero-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.hero-profile-image {
+  display: block;
+  width: 104px;
+  height: 104px;
+  flex: 0 0 104px;
+  object-fit: cover;
+  object-position: center 35%;
+  border: 2px solid var(--accent-strong);
+  border-radius: 50%;
+  box-shadow: 0 8px 28px #00000024;
+}
+
+.hero-profile .eyebrow {
+  margin: 0 0 5px;
+}
+
+.hero-profile-name {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.hero-profile-role {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .hero-profile {
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .hero-profile-image {
+    width: 82px;
+    height: 82px;
+    flex-basis: 82px;
+  }
+
+  .hero-profile-name {
+    font-size: 16px;
+  }
+}
