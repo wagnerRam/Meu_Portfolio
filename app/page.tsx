@@ -79,10 +79,10 @@ const projects: Project[] = [
   },
   {
     number: "06",
-    name: "Projeto CSV — Integração REA-JET",
+    name: "Sistema de Filas de Impressão Industrial",
     category: "PYTHON · AUTOMAÇÃO INDUSTRIAL",
     description:
-      "Sistema para preparar e enviar filas de códigos de impressão a controladores REA-PI. Processa arquivos CSV, gera mensagens XML e transmite cada código por TCP/IP, acompanhando eventos do equipamento e validando os QR Codes impressos por câmera.",
+      "Sistema para organizar e transmitir filas de códigos para impressão industrial. Processa arquivos CSV, gera mensagens XML e realiza o envio sequencial por TCP/IP, acompanha eventos do equipamento e valida os QR Codes impressos por meio de câmera.",
     technologies: [
       "Python",
       "TCP/IP · Sockets",
