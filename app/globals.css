@@ -2759,3 +2759,30 @@ button {
     font-size: 16px;
   }
 }
+
+
+/* LINKS PARA O CODIGO-FONTE DOS PROJETOS */
+.project-source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.project-source-link:hover {
+  color: var(--foreground);
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 600px) {
+  .project-source-link {
+    font-size: 11px;
+  }
+}
