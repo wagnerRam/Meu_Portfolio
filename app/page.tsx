@@ -23,9 +23,9 @@ const projects: Project[] = [
     name: "ThawBlack — Site e Agendamento",
     category: "WEB · SITE E AGENDAMENTO",
     description:
-      "Site de uma barbearia com apresentação dos serviços e fluxo de agendamento para os clientes.",
+      "Projeto freelancer desenvolvido para uma barbearia real, com site institucional publicado e fluxo de agendamento para os clientes.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
-    status: "Freelancer · site publicado",
+    status: "Freelancer · cliente real",
     liveUrl: "https://thawblack.com.br",
     previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/",
     previewImage: "/images/landing-barbearia.png",
