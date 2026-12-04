@@ -51,6 +51,7 @@ const projects: Project[] = [
       "Site demonstrativo de uma clínica odontológica, com apresentação dos tratamentos, informações da clínica e canais de contato para novos pacientes.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     status: "Demonstração online",
+    liveUrl: "https://odonto-prime.wagner19ramos.workers.dev/",
     previewUrl: "https://odonto-prime.wagner19ramos.workers.dev/",
     repositoryUrl: "https://github.com/wagnerRam/odonto-prime",
   },
@@ -79,10 +80,10 @@ const projects: Project[] = [
   },
   {
     number: "06",
-    name: "Sistema de Filas de Impressão Industrial",
-    category: "PYTHON · AUTOMAÇÃO INDUSTRIAL",
+    name: "Sistema de Automação Industrial",
+    category: "PYTHON · AUTOMAÇÃO E INTEGRAÇÃO",
     description:
-      "Sistema para organizar e transmitir filas de códigos para impressão industrial. Processa arquivos CSV, gera mensagens XML e realiza o envio sequencial por TCP/IP, acompanha eventos do equipamento e valida os QR Codes impressos por meio de câmera.",
+      "Sistema para organizar filas de códigos de impressão e integrá-las a equipamentos industriais. Processa arquivos CSV, prepara mensagens XML, realiza comunicação TCP/IP, acompanha eventos do processo e valida os códigos impressos por leitura de QR Code.",
     technologies: [
       "Python",
       "TCP/IP · Sockets",
