@@ -14,6 +14,7 @@ interface Project {
   previewUrl?: string;
   previewImage?: string;
   repositoryUrl?: string;
+  liveUrl?: string;
 }
 
 const projects: Project[] = [
@@ -24,7 +25,8 @@ const projects: Project[] = [
     description:
       "Site de uma barbearia com apresentação dos serviços e fluxo de agendamento para os clientes.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
-    status: "Demonstração online",
+    status: "Freelancer · site publicado",
+    liveUrl: "https://thawblack.com.br",
     previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/",
     previewImage: "/images/landing-barbearia.png",
     repositoryUrl: "https://github.com/wagnerRam/thawblack-portfolio",
@@ -318,6 +320,16 @@ export default function Home() {
                   />
                 ) : (
                   <span className="project-arrow">↗</span>
+                )}
+                {project.liveUrl && (
+                  <a
+                    className="project-source-link"
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Acessar site publicado ↗
+                  </a>
                 )}
                 {project.repositoryUrl && (
                   <a
