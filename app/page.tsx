@@ -16,7 +16,6 @@ interface Project {
 }
 
 const projects: Project[] = [
-
   {
     number: "01",
     name: "ThawBlack — Site e Agendamento",
@@ -28,7 +27,6 @@ const projects: Project[] = [
     previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/",
     previewImage: "/images/landing-barbearia.png",
   },
-
   {
     number: "02",
     name: "ThawBlack — Dashboard",
@@ -40,7 +38,6 @@ const projects: Project[] = [
     previewUrl: "https://thawblack-portfolio-8p2i.vercel.app/dashboard",
     previewImage: "/images/dashboard.png",
   },
-
   {
     number: "03",
     name: "Odonto Prime",
@@ -49,9 +46,8 @@ const projects: Project[] = [
       "Site demonstrativo de uma clínica odontológica, com apresentação dos tratamentos, informações da clínica e canais de contato para novos pacientes.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     status: "Demonstração online",
-    previewUrl: "https\://odonto-prime.wagner19ramos.workers.dev",
+    previewUrl: "https://odonto-prime.wagner19ramos.workers.dev/",
   },
-
   {
     number: "04",
     name: "Election Pipeline",
@@ -61,7 +57,6 @@ const projects: Project[] = [
     technologies: ["Python", "Pytest", "API de dados"],
     status: "Projeto pessoal",
   },
-
   {
     number: "05",
     name: "Automação industrial",
@@ -74,7 +69,6 @@ const projects: Project[] = [
 ];
 
 const skills = [
-
   "JavaScript",
   "TypeScript",
   "React",
@@ -182,7 +176,7 @@ export default function Home() {
           </div>
           <div className="hero-card-bottom">
             <span>PROJETOS E EXPERIMENTAÇÃO</span>
-            <span>01 / 04</span>
+            <span>01 / {String(projects.length).padStart(2, "0")}</span>
           </div>
         </div>
         <a className="scroll-indicator" href="#sobre">
