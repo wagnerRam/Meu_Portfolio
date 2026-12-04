@@ -109,7 +109,21 @@ export default function Home() {
             <span className="status-dot" />
             PORTFÓLIO DE DESENVOLVIMENTO
           </div>
-          <p className="eyebrow">OLÁ, MEU NOME É WAGNER RAMOS</p>
+          <div className="hero-profile">
+            <Image
+              src="/images/perfil.png"
+              alt="Foto de Wagner Ramos"
+              width={104}
+              height={104}
+              priority
+              className="hero-profile-image"
+            />
+            <div>
+              <p className="eyebrow">OLÁ, MEU NOME É</p>
+              <p className="hero-profile-name">WAGNER RAMOS</p>
+              <p className="hero-profile-role">Desenvolvedor de Software</p>
+            </div>
+          </div>
           <h1>
             Transformando
             <br />
