@@ -56,6 +56,17 @@ const projects: Project[] = [
   },
   {
     number: "04",
+    name: "Serralheria Atual",
+    category: "WEB · SITE INSTITUCIONAL",
+    description:
+      "Site institucional desenvolvido para uma empresa real de serralheria, com apresentação dos serviços, galeria de projetos e formulário de contato para solicitação de orçamentos integrado ao Supabase.",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
+    status: "Projeto freelancer · site publicado",
+    liveUrl: "https://serralheria-atual.vercel.app",
+    repositoryUrl: "https://github.com/wagnerRam/serralheriaAtual",
+  },
+  {
+    number: "05",
     name: "Election Pipeline",
     category: "PYTHON · DADOS",
     description:
@@ -65,7 +76,7 @@ const projects: Project[] = [
     repositoryUrl: "https://github.com/wagnerRam/election_pipeline",
   },
   {
-    number: "05",
+    number: "06",
     name: "Automação industrial",
     category: "SOFTWARE · AUTOMAÇÃO E INTEGRAÇÃO",
     description:
