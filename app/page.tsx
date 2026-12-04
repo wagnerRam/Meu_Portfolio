@@ -79,12 +79,20 @@ const projects: Project[] = [
   },
   {
     number: "06",
-    name: "Automação industrial",
-    category: "SOFTWARE · AUTOMAÇÃO E INTEGRAÇÃO",
+    name: "Projeto CSV — Integração REA-JET",
+    category: "PYTHON · AUTOMAÇÃO INDUSTRIAL",
     description:
-      "Desenvolvimento de soluções para comunicação com equipamentos industriais, incluindo bibliotecas em C e integração com sistemas de automação.",
-    technologies: ["C", "Python", "Integração de sistemas"],
-    status: "Experiência profissional",
+      "Sistema para preparar e enviar filas de códigos de impressão a controladores REA-PI. Processa arquivos CSV, gera mensagens XML e transmite cada código por TCP/IP, acompanhando eventos do equipamento e validando os QR Codes impressos por câmera.",
+    technologies: [
+      "Python",
+      "TCP/IP · Sockets",
+      "XML",
+      "Flask",
+      "Pandas",
+      "OpenCV · Pyzbar",
+    ],
+    status: "Projeto próprio · automação industrial",
+    repositoryUrl: "https://github.com/wagnerRam/Projeto_csv",
   },
 ];
 
